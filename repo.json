@@ -1,0 +1,24 @@
+{
+  "name": "Wraithdrakes Homebrew Repository",
+  "description": "Custom Wraithdrakes detachment and characters for Space Marines",
+  "battleScribeVersion": "2.03",
+  "version": "1.0.0",
+  "repositories": [],
+  "index": [
+    {
+      "name": "Warhammer 40,000",
+      "file": "Warhammer 40,000.gst",
+      "repository": false
+    },
+    {
+      "name": "Imperium - Space Marines",
+      "file": "Imperium - Space Marines.cat",
+      "repository": false
+    },
+    {
+      "name": "Imperium - Adeptus Astartes - Wraithdrakes",
+      "file": "Imperium - Adeptus Astartes - Wraithdrakes.cat",
+      "repository": false
+    }
+  ]
+}
